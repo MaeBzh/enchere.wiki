@@ -1,4 +1,4 @@
-Liste des technologies utilisés dans le projet : 
+### Liste des technologies utilisés dans le projet : 
 * ****PHP 7.2.1****
 * ****SGBD MySQL 5.6.33****
 * ****HTML5, CSS3, Javascript avec JQuery****
